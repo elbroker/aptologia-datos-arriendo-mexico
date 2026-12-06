@@ -1,0 +1,7 @@
+lugar,operacion,n_retirados,mediana_dias,p25_dias,p75_dias,pct_7d,pct_30d,pais,estudio_url,periodo
+Ciudad de México (México),renta,904,6,3,12,56.31,99.34,México,https://www.aptologia.com/estudios/tiempo-publicado-renta-ciudad-de-mexico-mexico,diciembre de 2026
+Guadalajara (México),renta,169,5,2,6,81.66,100.0,México,https://www.aptologia.com/estudios/tiempo-publicado-renta-guadalajara-mexico,diciembre de 2026
+México,renta,1919,5,3,10,67.33,99.58,México,https://www.aptologia.com/estudios/tiempo-publicado-renta-mexico,diciembre de 2026
+Monterrey (México),renta,367,5,5,6,80.38,99.46,México,https://www.aptologia.com/estudios/tiempo-publicado-renta-monterrey-mexico,diciembre de 2026
+San Pedro Garza García (México),renta,83,5,4,13,60.24,100.0,México,https://www.aptologia.com/estudios/tiempo-publicado-renta-san-pedro-garza-garcia-mexico,diciembre de 2026
+Zapopan (México),renta,304,5,2,7,77.96,100.0,México,https://www.aptologia.com/estudios/tiempo-publicado-renta-zapopan-mexico,diciembre de 2026

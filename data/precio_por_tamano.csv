@@ -1,0 +1,70 @@
+lugar,operacion,rango_m2,n,mediana_local,mediana_m2_local,mediana_usd,moneda,pais,estudio_url,periodo
+"Aldea Zamá, Tulum (México)",renta,40-69,42,15000,287,759,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-aldea-zama-tulum-mexico,diciembre de 2026
+"Aldea Zamá, Tulum (México)",renta,70-99,67,22000,240,1113,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-aldea-zama-tulum-mexico,diciembre de 2026
+"Aldea Zamá, Tulum (México)",renta,100-149,66,23000,204,1164,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-aldea-zama-tulum-mexico,diciembre de 2026
+Ciudad de México (México),renta,<40,271,20150,608,1020,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-ciudad-de-mexico-mexico,diciembre de 2026
+Ciudad de México (México),renta,40-69,1240,22000,400,1113,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-ciudad-de-mexico-mexico,diciembre de 2026
+Ciudad de México (México),renta,70-99,1195,28000,339,1417,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-ciudad-de-mexico-mexico,diciembre de 2026
+Ciudad de México (México),renta,100-149,1125,35000,300,1771,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-ciudad-de-mexico-mexico,diciembre de 2026
+Ciudad de México (México),renta,150+,2222,70000,276,3542,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-ciudad-de-mexico-mexico,diciembre de 2026
+"Colonia Cuauhtémoc, Ciudad de México (México)",renta,40-69,71,22000,383,1113,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-colonia-cuauhtemoc-ciudad-de-mexico-mexico,diciembre de 2026
+"Colonia Cuauhtémoc, Ciudad de México (México)",renta,70-99,47,32000,391,1619,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-colonia-cuauhtemoc-ciudad-de-mexico-mexico,diciembre de 2026
+"Colonia Cuauhtémoc, Ciudad de México (México)",renta,100-149,37,39000,327,1973,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-colonia-cuauhtemoc-ciudad-de-mexico-mexico,diciembre de 2026
+"Country Club, Guadalajara (México)",renta,40-69,38,22000,396,1113,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-country-club-guadalajara-mexico,diciembre de 2026
+"Country Club, Guadalajara (México)",renta,70-99,35,28000,354,1417,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-country-club-guadalajara-mexico,diciembre de 2026
+"Country Club, Guadalajara (México)",renta,150+,33,45000,217,2277,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-country-club-guadalajara-mexico,diciembre de 2026
+Guadalajara (México),renta,<40,97,15200,434,769,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-guadalajara-mexico,diciembre de 2026
+Guadalajara (México),renta,40-69,423,18000,341,911,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-guadalajara-mexico,diciembre de 2026
+Guadalajara (México),renta,70-99,388,23000,286,1164,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-guadalajara-mexico,diciembre de 2026
+Guadalajara (México),renta,100-149,263,29000,248,1467,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-guadalajara-mexico,diciembre de 2026
+Guadalajara (México),renta,150+,312,41534,160,2102,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-guadalajara-mexico,diciembre de 2026
+"Juárez, Ciudad de México (México)",renta,<40,43,21514,650,1089,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-juarez-ciudad-de-mexico-mexico,diciembre de 2026
+"Juárez, Ciudad de México (México)",renta,40-69,91,32500,632,1645,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-juarez-ciudad-de-mexico-mexico,diciembre de 2026
+"Juárez, Ciudad de México (México)",renta,70-99,56,36695,480,1857,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-juarez-ciudad-de-mexico-mexico,diciembre de 2026
+"Juárez, Ciudad de México (México)",renta,100-149,39,44000,400,2226,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-juarez-ciudad-de-mexico-mexico,diciembre de 2026
+"La Veleta, Tulum (México)",renta,40-69,61,14000,265,708,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-la-veleta-tulum-mexico,diciembre de 2026
+"La Veleta, Tulum (México)",renta,70-99,64,17000,195,860,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-la-veleta-tulum-mexico,diciembre de 2026
+"La Veleta, Tulum (México)",renta,100-149,81,19000,139,961,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-la-veleta-tulum-mexico,diciembre de 2026
+"Ladrillera, Monterrey (México)",renta,40-69,31,26500,470,1341,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-ladrillera-monterrey-mexico,diciembre de 2026
+"Ladrillera, Monterrey (México)",renta,70-99,45,34300,390,1736,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-ladrillera-monterrey-mexico,diciembre de 2026
+"Ladrillera, Monterrey (México)",renta,100-149,32,38000,325,1923,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-ladrillera-monterrey-mexico,diciembre de 2026
+México,renta,<40,738,16500,529,835,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-mexico,diciembre de 2026
+México,renta,40-69,2950,20000,372,1012,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-mexico,diciembre de 2026
+México,renta,70-99,3335,25000,309,1265,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-mexico,diciembre de 2026
+México,renta,100-149,3205,32000,272,1619,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-mexico,diciembre de 2026
+México,renta,150+,4978,55000,212,2783,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-mexico,diciembre de 2026
+Monterrey (México),renta,<40,191,16500,514,835,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-monterrey-mexico,diciembre de 2026
+Monterrey (México),renta,40-69,515,21500,397,1088,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-monterrey-mexico,diciembre de 2026
+Monterrey (México),renta,70-99,593,28000,341,1417,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-monterrey-mexico,diciembre de 2026
+Monterrey (México),renta,100-149,496,33000,283,1670,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-monterrey-mexico,diciembre de 2026
+Monterrey (México),renta,150+,654,36000,140,1822,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-monterrey-mexico,diciembre de 2026
+"Puerta de Hierro, Zapopan (México)",renta,70-99,34,35000,369,1771,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-puerta-de-hierro-zapopan-mexico,diciembre de 2026
+"Puerta de Hierro, Zapopan (México)",renta,100-149,79,45000,355,2277,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-puerta-de-hierro-zapopan-mexico,diciembre de 2026
+"Puerta de Hierro, Zapopan (México)",renta,150+,172,65000,300,3289,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-puerta-de-hierro-zapopan-mexico,diciembre de 2026
+"Region 15, Tulum (México)",renta,40-69,42,16000,280,810,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-region-15-tulum-mexico,diciembre de 2026
+"Region 15, Tulum (México)",renta,70-99,66,18000,212,911,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-region-15-tulum-mexico,diciembre de 2026
+"Region 15, Tulum (México)",renta,100-149,47,22500,187,1139,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-region-15-tulum-mexico,diciembre de 2026
+"Roma Norte, Ciudad de México (México)",renta,40-69,83,30000,594,1518,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-roma-norte-ciudad-de-mexico-mexico,diciembre de 2026
+"Roma Norte, Ciudad de México (México)",renta,70-99,51,39500,457,1999,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-roma-norte-ciudad-de-mexico-mexico,diciembre de 2026
+"Roma Norte, Ciudad de México (México)",renta,100-149,56,40000,381,2024,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-roma-norte-ciudad-de-mexico-mexico,diciembre de 2026
+"Roma Norte, Ciudad de México (México)",renta,150+,32,65000,358,3289,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-roma-norte-ciudad-de-mexico-mexico,diciembre de 2026
+San Pedro Garza García (México),renta,<40,44,24000,787,1214,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-san-pedro-garza-garcia-mexico,diciembre de 2026
+San Pedro Garza García (México),renta,40-69,129,36000,633,1822,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-san-pedro-garza-garcia-mexico,diciembre de 2026
+San Pedro Garza García (México),renta,70-99,167,42000,500,2125,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-san-pedro-garza-garcia-mexico,diciembre de 2026
+San Pedro Garza García (México),renta,100-149,190,55000,454,2783,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-san-pedro-garza-garcia-mexico,diciembre de 2026
+San Pedro Garza García (México),renta,150+,415,80000,295,4048,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-san-pedro-garza-garcia-mexico,diciembre de 2026
+"Tulum Centro, Tulum (México)",renta,40-69,42,13800,255,698,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-tulum-centro-tulum-mexico,diciembre de 2026
+"Tulum Centro, Tulum (México)",renta,70-99,89,17000,200,860,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-tulum-centro-tulum-mexico,diciembre de 2026
+"Tulum Centro, Tulum (México)",renta,100-149,70,21750,187,1101,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-tulum-centro-tulum-mexico,diciembre de 2026
+Tulum (México),renta,40-69,213,15000,267,759,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-tulum-mexico,diciembre de 2026
+Tulum (México),renta,70-99,330,18000,208,911,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-tulum-mexico,diciembre de 2026
+Tulum (México),renta,100-149,325,21500,180,1088,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-tulum-mexico,diciembre de 2026
+Tulum (México),renta,150+,79,35500,167,1796,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-tulum-mexico,diciembre de 2026
+"Valle Real, Zapopan (México)",renta,70-99,34,27250,315,1379,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-valle-real-zapopan-mexico,diciembre de 2026
+"Valle Real, Zapopan (México)",renta,100-149,67,35000,281,1771,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-valle-real-zapopan-mexico,diciembre de 2026
+"Valle Real, Zapopan (México)",renta,150+,60,49900,210,2525,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-valle-real-zapopan-mexico,diciembre de 2026
+Zapopan (México),renta,<40,49,13000,450,658,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-zapopan-mexico,diciembre de 2026
+Zapopan (México),renta,40-69,282,16500,310,835,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-zapopan-mexico,diciembre de 2026
+Zapopan (México),renta,70-99,496,20000,249,1012,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-zapopan-mexico,diciembre de 2026
+Zapopan (México),renta,100-149,560,27950,237,1414,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-zapopan-mexico,diciembre de 2026
+Zapopan (México),renta,150+,909,45000,166,2277,MXN,México,https://www.aptologia.com/estudios/precio-por-tamano-renta-zapopan-mexico,diciembre de 2026

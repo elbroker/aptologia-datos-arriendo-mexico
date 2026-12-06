@@ -1,0 +1,188 @@
+lugar,operacion,tipo,n,mediana_local,p25_local,p75_local,mediana_usd,mediana_m2_local,moneda,pais,estudio_url,periodo
+"Ahuehuetes Anahuac, Ciudad de México (México)",renta,todos,30,28000,18700.0,33750.0,1417,341.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ahuehuetes-anahuac-ciudad-de-mexico-mexico,diciembre de 2026
+"Ahuehuetes Anahuac, Ciudad de México (México)",renta,Apartamentos,30,28000,,,1417,341.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ahuehuetes-anahuac-ciudad-de-mexico-mexico,diciembre de 2026
+"Aldea Zamá, Tulum (México)",renta,todos,210,22000,16000.0,30000.0,1113,228.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-aldea-zama-tulum-mexico,diciembre de 2026
+"Aldea Zamá, Tulum (México)",renta,Apartamentos,181,20000,,,1012,221.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-aldea-zama-tulum-mexico,diciembre de 2026
+Álvaro Obregón (México),renta,todos,110,150120,85030.0,243946.0,7596,380.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-alvaro-obregon-mexico,diciembre de 2026
+Álvaro Obregón (México),renta,Otros,101,151240,,,7653,380.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-alvaro-obregon-mexico,diciembre de 2026
+"Americana, Guadalajara (México)",renta,todos,138,21250,18000.0,30000.0,1075,288.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-americana-guadalajara-mexico,diciembre de 2026
+"Americana, Guadalajara (México)",renta,Apartamentos,124,21000,,,1063,310.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-americana-guadalajara-mexico,diciembre de 2026
+"Ampliación Estado de Hidalgo, Ciudad de México (México)",renta,todos,56,26246,18005.0,32260.0,1328,244.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ampliacion-estado-de-hidalgo-ciudad-de-mexico-mexico,diciembre de 2026
+"Ampliación Estado de Hidalgo, Ciudad de México (México)",renta,Apartamentos,55,26004,,,1316,245.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ampliacion-estado-de-hidalgo-ciudad-de-mexico-mexico,diciembre de 2026
+"Ampliación Granada, Ciudad de México (México)",renta,todos,155,45000,36000.0,60000.0,2277,492.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ampliacion-granada-ciudad-de-mexico-mexico,diciembre de 2026
+"Ampliación Granada, Ciudad de México (México)",renta,Apartamentos,153,44500,,,2252,492.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ampliacion-granada-ciudad-de-mexico-mexico,diciembre de 2026
+"Anáhuac I Sección, Ciudad de México (México)",renta,todos,61,33500,25503.0,42500.0,1695,397.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-anahuac-i-seccion-ciudad-de-mexico-mexico,diciembre de 2026
+"Anáhuac I Sección, Ciudad de México (México)",renta,Apartamentos,61,33500,,,1695,397.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-anahuac-i-seccion-ciudad-de-mexico-mexico,diciembre de 2026
+"Anzures, Miguel Hidalgo (México)",renta,todos,32,59350,36669.0,90125.0,3003,375.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-anzures-miguel-hidalgo-mexico,diciembre de 2026
+"Anzures, Miguel Hidalgo (México)",renta,Otros,32,59350,,,3003,375.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-anzures-miguel-hidalgo-mexico,diciembre de 2026
+"Arcos Vallarta, Guadalajara (México)",renta,todos,112,21000,17695.0,26000.0,1063,298.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-arcos-vallarta-guadalajara-mexico,diciembre de 2026
+"Arcos Vallarta, Guadalajara (México)",renta,Apartamentos,106,20900,,,1058,300.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-arcos-vallarta-guadalajara-mexico,diciembre de 2026
+"Bosque Real, Ciudad de México (México)",renta,todos,31,44000,40150.0,55000.0,2226,226.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-bosque-real-ciudad-de-mexico-mexico,diciembre de 2026
+"Bosques de las Lomas, Ciudad de México (México)",renta,todos,63,100000,60000.0,146708.0,5060,237.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-bosques-de-las-lomas-ciudad-de-mexico-mexico,diciembre de 2026
+"Bosques de las Lomas, Ciudad de México (México)",renta,Apartamentos,31,70000,,,3542,,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-bosques-de-las-lomas-ciudad-de-mexico-mexico,diciembre de 2026
+"Bosques de las Lomas, Ciudad de México (México)",renta,Casas,32,137500,,,6958,220.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-bosques-de-las-lomas-ciudad-de-mexico-mexico,diciembre de 2026
+Ciudad de México (México),renta,todos,6307,35000,24000.0,60000.0,1771,325.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ciudad-de-mexico-mexico,diciembre de 2026
+Ciudad de México (México),renta,Apartamentos,5565,33000,,,1670,341.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ciudad-de-mexico-mexico,diciembre de 2026
+Ciudad de México (México),renta,Casas,742,60000,,,3036,191.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ciudad-de-mexico-mexico,diciembre de 2026
+"Ciudad Del Sol, Zapopan (México)",renta,todos,33,26000,21500.0,38000.0,1316,199.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ciudad-del-sol-zapopan-mexico,diciembre de 2026
+"Ciudad Granja, Zapopan (México)",renta,todos,34,24950,21925.0,26750.0,1262,218.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ciudad-granja-zapopan-mexico,diciembre de 2026
+"Colomos Providencia, Guadalajara (México)",renta,todos,34,28000,24775.0,31875.0,1417,348.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colomos-providencia-guadalajara-mexico,diciembre de 2026
+"Colomos Providencia, Guadalajara (México)",renta,Apartamentos,32,28000,,,1417,353.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colomos-providencia-guadalajara-mexico,diciembre de 2026
+"Colonia Americana, Guadalajara (México)",renta,todos,41,21500,17500.0,26000.0,1088,297.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colonia-americana-guadalajara-mexico,diciembre de 2026
+"Colonia Americana, Guadalajara (México)",renta,Apartamentos,38,21000,,,1063,306.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colonia-americana-guadalajara-mexico,diciembre de 2026
+"Colonia Anzures, Ciudad de México (México)",renta,todos,44,37000,26000.0,71250.0,1872,302.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colonia-anzures-ciudad-de-mexico-mexico,diciembre de 2026
+"Colonia Anzures, Ciudad de México (México)",renta,Apartamentos,30,30750,,,1556,323.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colonia-anzures-ciudad-de-mexico-mexico,diciembre de 2026
+"Colonia Ciudad Granja, Zapopan (México)",renta,todos,42,22000,17000.0,24375.0,1113,218.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colonia-ciudad-granja-zapopan-mexico,diciembre de 2026
+"Colonia Ciudad Granja, Zapopan (México)",renta,Apartamentos,32,20900,,,1058,,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colonia-ciudad-granja-zapopan-mexico,diciembre de 2026
+"Colonia Cuauhtémoc, Ciudad de México (México)",renta,todos,198,28000,21000.0,38875.0,1417,389.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colonia-cuauhtemoc-ciudad-de-mexico-mexico,diciembre de 2026
+"Colonia Cuauhtémoc, Ciudad de México (México)",renta,Apartamentos,187,28000,,,1417,413.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colonia-cuauhtemoc-ciudad-de-mexico-mexico,diciembre de 2026
+"Colonia Olivar de los Padres, Ciudad de México (México)",renta,todos,34,29250,22875.0,34900.0,1480,,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colonia-olivar-de-los-padres-ciudad-de-mexico-mexico,diciembre de 2026
+"Colonia Puerta de Hierro, Zapopan (México)",renta,todos,37,57000,45000.0,75000.0,2884,297.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colonia-puerta-de-hierro-zapopan-mexico,diciembre de 2026
+"Colonia Puerta de Hierro, Zapopan (México)",renta,Apartamentos,31,53000,,,2682,303.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-colonia-puerta-de-hierro-zapopan-mexico,diciembre de 2026
+"Condesa, Ciudad de México (México)",renta,todos,115,42000,28350.0,53400.0,2125,461.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-condesa-ciudad-de-mexico-mexico,diciembre de 2026
+"Condesa, Ciudad de México (México)",renta,Apartamentos,112,41500,,,2100,461.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-condesa-ciudad-de-mexico-mexico,diciembre de 2026
+"Country Club, Guadalajara (México)",renta,todos,148,29000,22375.0,40000.0,1467,347.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-country-club-guadalajara-mexico,diciembre de 2026
+"Country Club, Guadalajara (México)",renta,Apartamentos,144,29000,,,1467,349.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-country-club-guadalajara-mexico,diciembre de 2026
+Cuauhtémoc (México),renta,todos,102,61805,41850.0,139988.0,3127,368.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-cuauhtemoc-mexico,diciembre de 2026
+Cuauhtémoc (México),renta,Otros,72,105688,,,5348,350.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-cuauhtemoc-mexico,diciembre de 2026
+"Del Valle Centro, Ciudad de México (México)",renta,todos,108,32000,26751.0,39000.0,1619,304.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-del-valle-centro-ciudad-de-mexico-mexico,diciembre de 2026
+"Del Valle Centro, Ciudad de México (México)",renta,Apartamentos,96,31505,,,1594,311.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-del-valle-centro-ciudad-de-mexico-mexico,diciembre de 2026
+"Del Valle Norte, Ciudad de México (México)",renta,todos,37,30500,23500.0,37000.0,1543,295.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-del-valle-norte-ciudad-de-mexico-mexico,diciembre de 2026
+"Del Valle Norte, Ciudad de México (México)",renta,Apartamentos,31,26320,,,1332,328.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-del-valle-norte-ciudad-de-mexico-mexico,diciembre de 2026
+"Del Valle Sur, Ciudad de México (México)",renta,todos,32,32000,26750.0,39925.0,1619,254.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-del-valle-sur-ciudad-de-mexico-mexico,diciembre de 2026
+"Fraccionamiento Vallarta Norte, Guadalajara (México)",renta,todos,34,33500,26155.0,43100.0,1695,,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-fraccionamiento-vallarta-norte-guadalajara-mexico,diciembre de 2026
+"Fraccionamiento Vallarta Norte, Guadalajara (México)",renta,Apartamentos,31,33000,,,1670,,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-fraccionamiento-vallarta-norte-guadalajara-mexico,diciembre de 2026
+"Fraccionamiento Valle Imperial, Zapopan (México)",renta,todos,43,21000,17250.0,24000.0,1063,140.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-fraccionamiento-valle-imperial-zapopan-mexico,diciembre de 2026
+"Fraccionamiento Valle Imperial, Zapopan (México)",renta,Casas,32,23000,,,1164,,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-fraccionamiento-valle-imperial-zapopan-mexico,diciembre de 2026
+"Granada, Ciudad de México (México)",renta,todos,142,45000,35000.0,62250.0,2277,449.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-granada-ciudad-de-mexico-mexico,diciembre de 2026
+"Granada, Ciudad de México (México)",renta,Apartamentos,138,43500,,,2201,455.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-granada-ciudad-de-mexico-mexico,diciembre de 2026
+Guadalajara (México),renta,todos,1545,23000,17000.0,31500.0,1164,271.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-guadalajara-mexico,diciembre de 2026
+Guadalajara (México),renta,Apartamentos,1332,22000,,,1113,288.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-guadalajara-mexico,diciembre de 2026
+Guadalajara (México),renta,Casas,204,40000,,,2024,129.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-guadalajara-mexico,diciembre de 2026
+"Guadalupe Inn, Álvaro Obregón (México)",renta,todos,30,176320,138985.0,253555.0,8922,380.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-guadalupe-inn-alvaro-obregon-mexico,diciembre de 2026
+"Guadalupe Inn, Álvaro Obregón (México)",renta,Otros,30,176320,,,8922,380.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-guadalupe-inn-alvaro-obregon-mexico,diciembre de 2026
+"Hipódromo Condesa, Ciudad de México (México)",renta,todos,89,45000,31300.0,58000.0,2277,436.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-hipodromo-condesa-ciudad-de-mexico-mexico,diciembre de 2026
+"Hipódromo Condesa, Ciudad de México (México)",renta,Apartamentos,82,45000,,,2277,445.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-hipodromo-condesa-ciudad-de-mexico-mexico,diciembre de 2026
+"Jardín Real, Zapopan (México)",renta,todos,45,29500,22500.0,42000.0,1493,156.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-jardin-real-zapopan-mexico,diciembre de 2026
+"Jardines del Pedregal, Ciudad de México (México)",renta,todos,57,55000,31000.0,140000.0,2783,261.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-jardines-del-pedregal-ciudad-de-mexico-mexico,diciembre de 2026
+"Jardines del Pedregal, Ciudad de México (México)",renta,Apartamentos,30,32000,,,1619,,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-jardines-del-pedregal-ciudad-de-mexico-mexico,diciembre de 2026
+"Jardines Universidad, Zapopan (México)",renta,todos,65,28000,23000.0,47000.0,1417,288.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-jardines-universidad-zapopan-mexico,diciembre de 2026
+"Jardines Universidad, Zapopan (México)",renta,Apartamentos,52,26450,,,1338,300.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-jardines-universidad-zapopan-mexico,diciembre de 2026
+"Juárez, Ciudad de México (México)",renta,todos,249,35000,26300.0,44882.0,1771,539.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-juarez-ciudad-de-mexico-mexico,diciembre de 2026
+"Juárez, Ciudad de México (México)",renta,Apartamentos,249,35000,,,1771,539.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-juarez-ciudad-de-mexico-mexico,diciembre de 2026
+"Juárez, Cuauhtémoc (México)",renta,todos,43,92000,52125.0,252349.0,4655,410.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-juarez-cuauhtemoc-mexico,diciembre de 2026
+"Juárez, Cuauhtémoc (México)",renta,Otros,39,109715,,,5552,400.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-juarez-cuauhtemoc-mexico,diciembre de 2026
+"La Veleta, Tulum (México)",renta,todos,253,17000,12500.0,25000.0,860,200.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-la-veleta-tulum-mexico,diciembre de 2026
+"La Veleta, Tulum (México)",renta,Apartamentos,215,16000,,,810,191.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-la-veleta-tulum-mexico,diciembre de 2026
+"La Veleta, Tulum (México)",renta,Casas,37,35000,,,1771,289.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-la-veleta-tulum-mexico,diciembre de 2026
+"Ladrillera, Monterrey (México)",renta,todos,127,34000,27050.0,38950.0,1720,385.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ladrillera-monterrey-mexico,diciembre de 2026
+"Ladrillera, Monterrey (México)",renta,Apartamentos,125,34000,,,1720,385.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ladrillera-monterrey-mexico,diciembre de 2026
+"Ladron de Guevara, Guadalajara (México)",renta,todos,37,25000,21000.0,30000.0,1265,278.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ladron-de-guevara-guadalajara-mexico,diciembre de 2026
+"Ladron de Guevara, Guadalajara (México)",renta,Apartamentos,31,23230,,,1175,287.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-ladron-de-guevara-guadalajara-mexico,diciembre de 2026
+"Lafayette, Guadalajara (México)",renta,todos,42,20700,18625.0,24875.0,1047,293.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-lafayette-guadalajara-mexico,diciembre de 2026
+"Lafayette, Guadalajara (México)",renta,Apartamentos,42,20700,,,1047,293.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-lafayette-guadalajara-mexico,diciembre de 2026
+"Lomas Altas, Zapopan (México)",renta,todos,38,30125,25000.0,34625.0,1524,269.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-lomas-altas-zapopan-mexico,diciembre de 2026
+"Lomas Altas, Zapopan (México)",renta,Apartamentos,33,30250,,,1531,274.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-lomas-altas-zapopan-mexico,diciembre de 2026
+"Lomas de Chapultepec, Ciudad de México (México)",renta,todos,142,76500,50000.0,120000.0,3871,289.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-lomas-de-chapultepec-ciudad-de-mexico-mexico,diciembre de 2026
+"Lomas de Chapultepec, Ciudad de México (México)",renta,Apartamentos,100,60000,,,3036,288.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-lomas-de-chapultepec-ciudad-de-mexico-mexico,diciembre de 2026
+"Lomas de Chapultepec, Ciudad de México (México)",renta,Casas,42,143464,,,7259,293.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-lomas-de-chapultepec-ciudad-de-mexico-mexico,diciembre de 2026
+"Lomas de Santa Fe, Ciudad de México (México)",renta,todos,30,31000,26000.0,37625.0,1569,,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-lomas-de-santa-fe-ciudad-de-mexico-mexico,diciembre de 2026
+"Los Alpes, Ciudad de México (México)",renta,todos,55,28400,23500.0,34850.0,1437,322.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-los-alpes-ciudad-de-mexico-mexico,diciembre de 2026
+"Los Alpes, Ciudad de México (México)",renta,Apartamentos,52,28200,,,1427,324.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-los-alpes-ciudad-de-mexico-mexico,diciembre de 2026
+México,renta,todos,16351,29500,20000.0,47000.0,1493,291.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-mexico,diciembre de 2026
+México,renta,Apartamentos,12532,28000,,,1417,321.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-mexico,diciembre de 2026
+México,renta,Casas,3286,35000,,,1771,150.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-mexico,diciembre de 2026
+México,renta,Otros,533,50000,,,2530,350.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-mexico,diciembre de 2026
+Miguel Hidalgo (México),renta,todos,250,90000,50572.0,190958.0,4554,398.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-miguel-hidalgo-mexico,diciembre de 2026
+Miguel Hidalgo (México),renta,Apartamentos,37,60000,,,3036,467.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-miguel-hidalgo-mexico,diciembre de 2026
+Miguel Hidalgo (México),renta,Otros,210,100690,,,5095,395.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-miguel-hidalgo-mexico,diciembre de 2026
+Monterrey (México),renta,todos,2873,27000,20000.0,36000.0,1366,308.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-monterrey-mexico,diciembre de 2026
+Monterrey (México),renta,Apartamentos,2083,25500,,,1290,345.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-monterrey-mexico,diciembre de 2026
+Monterrey (México),renta,Casas,790,32000,,,1619,135.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-monterrey-mexico,diciembre de 2026
+"Nápoles, Ciudad de México (México)",renta,todos,102,27505,24400.0,35000.0,1392,338.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-napoles-ciudad-de-mexico-mexico,diciembre de 2026
+"Nápoles, Ciudad de México (México)",renta,Apartamentos,98,27500,,,1392,345.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-napoles-ciudad-de-mexico-mexico,diciembre de 2026
+"Narvarte Poniente, Ciudad de México (México)",renta,todos,55,29000,24750.0,36000.0,1467,271.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-narvarte-poniente-ciudad-de-mexico-mexico,diciembre de 2026
+"Narvarte Poniente, Ciudad de México (México)",renta,Apartamentos,46,29000,,,1467,290.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-narvarte-poniente-ciudad-de-mexico-mexico,diciembre de 2026
+"Nuevo México, Zapopan (México)",renta,todos,32,17650,15375.0,22000.0,893,173.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-nuevo-mexico-zapopan-mexico,diciembre de 2026
+"Obispado, Monterrey (México)",renta,todos,61,34000,25600.0,42500.0,1720,346.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-obispado-monterrey-mexico,diciembre de 2026
+"Obispado, Monterrey (México)",renta,Apartamentos,45,31000,,,1569,356.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-obispado-monterrey-mexico,diciembre de 2026
+"Periodista, Ciudad de México (México)",renta,todos,30,23067,18125.0,30753.0,1167,435.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-periodista-ciudad-de-mexico-mexico,diciembre de 2026
+"Periodista, Ciudad de México (México)",renta,Apartamentos,30,23067,,,1167,435.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-periodista-ciudad-de-mexico-mexico,diciembre de 2026
+"Polanco, Ciudad de México (México)",renta,todos,37,75000,65000.0,87000.0,3795,420.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-polanco-ciudad-de-mexico-mexico,diciembre de 2026
+"Polanco, Ciudad de México (México)",renta,Apartamentos,35,75000,,,3795,417.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-polanco-ciudad-de-mexico-mexico,diciembre de 2026
+"Polanco I Sección, Ciudad de México (México)",renta,todos,244,54500,35000.0,77250.0,2758,317.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-polanco-i-seccion-ciudad-de-mexico-mexico,diciembre de 2026
+"Polanco I Sección, Ciudad de México (México)",renta,Apartamentos,236,52507,,,2657,317.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-polanco-i-seccion-ciudad-de-mexico-mexico,diciembre de 2026
+"Polanco III Sección, Ciudad de México (México)",renta,todos,208,90000,68000.0,120000.0,4554,394.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-polanco-iii-seccion-ciudad-de-mexico-mexico,diciembre de 2026
+"Polanco III Sección, Ciudad de México (México)",renta,Apartamentos,181,85000,,,4301,392.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-polanco-iii-seccion-ciudad-de-mexico-mexico,diciembre de 2026
+"Polanco IV Sección, Ciudad de México (México)",renta,todos,488,80000,60000.0,110000.0,4048,394.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-polanco-iv-seccion-ciudad-de-mexico-mexico,diciembre de 2026
+"Polanco IV Sección, Ciudad de México (México)",renta,Apartamentos,459,77500,,,3922,394.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-polanco-iv-seccion-ciudad-de-mexico-mexico,diciembre de 2026
+"Polanco V Sección, Ciudad de México (México)",renta,todos,132,75000,51500.0,98250.0,3795,389.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-polanco-v-seccion-ciudad-de-mexico-mexico,diciembre de 2026
+"Polanco V Sección, Ciudad de México (México)",renta,Apartamentos,123,75000,,,3795,389.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-polanco-v-seccion-ciudad-de-mexico-mexico,diciembre de 2026
+"Polanco V Sección, Miguel Hidalgo (México)",renta,todos,46,66500,39875.0,99500.0,3365,442.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-polanco-v-seccion-miguel-hidalgo-mexico,diciembre de 2026
+"Polanco V Sección, Miguel Hidalgo (México)",renta,Otros,39,70000,,,3542,435.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-polanco-v-seccion-miguel-hidalgo-mexico,diciembre de 2026
+"Prados de Providencia, Guadalajara (México)",renta,todos,63,29000,24000.0,41500.0,1467,254.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-prados-de-providencia-guadalajara-mexico,diciembre de 2026
+"Prados de Providencia, Guadalajara (México)",renta,Apartamentos,54,27950,,,1414,261.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-prados-de-providencia-guadalajara-mexico,diciembre de 2026
+"Providencia, Guadalajara (México)",renta,todos,91,29000,22250.0,37500.0,1467,354.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-providencia-guadalajara-mexico,diciembre de 2026
+"Providencia, Guadalajara (México)",renta,Apartamentos,77,28000,,,1417,361.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-providencia-guadalajara-mexico,diciembre de 2026
+"Puerta de Hierro, Monterrey (México)",renta,todos,47,25000,22000.0,35000.0,1265,123.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-puerta-de-hierro-monterrey-mexico,diciembre de 2026
+"Puerta de Hierro, Monterrey (México)",renta,Casas,47,25000,,,1265,123.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-puerta-de-hierro-monterrey-mexico,diciembre de 2026
+"Puerta de Hierro, Zapopan (México)",renta,todos,292,55000,40000.0,73000.0,2783,333.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-puerta-de-hierro-zapopan-mexico,diciembre de 2026
+"Puerta de Hierro, Zapopan (México)",renta,Apartamentos,270,52750,,,2669,341.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-puerta-de-hierro-zapopan-mexico,diciembre de 2026
+"Puerta del Valle, Zapopan (México)",renta,todos,47,27500,24000.0,32750.0,1392,304.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-puerta-del-valle-zapopan-mexico,diciembre de 2026
+"Puerta del Valle, Zapopan (México)",renta,Apartamentos,46,27500,,,1392,305.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-puerta-del-valle-zapopan-mexico,diciembre de 2026
+"Region 15, Tulum (México)",renta,todos,209,18000,15000.0,30000.0,911,225.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-region-15-tulum-mexico,diciembre de 2026
+"Region 15, Tulum (México)",renta,Apartamentos,187,18000,,,911,214.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-region-15-tulum-mexico,diciembre de 2026
+"Roma, Monterrey (México)",renta,todos,53,19000,14000.0,25000.0,961,350.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-roma-monterrey-mexico,diciembre de 2026
+"Roma, Monterrey (México)",renta,Apartamentos,44,17163,,,868,380.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-roma-monterrey-mexico,diciembre de 2026
+"Roma Norte, Ciudad de México (México)",renta,todos,248,35750,28600.0,47500.0,1809,457.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-roma-norte-ciudad-de-mexico-mexico,diciembre de 2026
+"Roma Norte, Ciudad de México (México)",renta,Apartamentos,241,35000,,,1771,457.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-roma-norte-ciudad-de-mexico-mexico,diciembre de 2026
+"Roma Sur, Ciudad de México (México)",renta,todos,112,30000,25000.0,36500.0,1518,447.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-roma-sur-ciudad-de-mexico-mexico,diciembre de 2026
+"Roma Sur, Ciudad de México (México)",renta,Apartamentos,110,30000,,,1518,447.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-roma-sur-ciudad-de-mexico-mexico,diciembre de 2026
+"San Jerónimo, Monterrey (México)",renta,todos,60,29200,22875.0,38500.0,1478,304.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-san-jeronimo-monterrey-mexico,diciembre de 2026
+"San Jerónimo, Monterrey (México)",renta,Apartamentos,51,26500,,,1341,308.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-san-jeronimo-monterrey-mexico,diciembre de 2026
+"San Juan de Ocotán, Zapopan (México)",renta,todos,41,26000,21500.0,38000.0,1316,288.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-san-juan-de-ocotan-zapopan-mexico,diciembre de 2026
+"San Juan de Ocotán, Zapopan (México)",renta,Apartamentos,31,25000,,,1265,,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-san-juan-de-ocotan-zapopan-mexico,diciembre de 2026
+"San Pedro de los Pinos, Ciudad de México (México)",renta,todos,60,20850,15772.0,25339.0,1055,377.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-san-pedro-de-los-pinos-ciudad-de-mexico-mexico,diciembre de 2026
+"San Pedro de los Pinos, Ciudad de México (México)",renta,Apartamentos,59,20500,,,1037,377.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-san-pedro-de-los-pinos-ciudad-de-mexico-mexico,diciembre de 2026
+San Pedro Garza García (México),renta,todos,1040,55000,38000.0,76000.0,2783,426.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-san-pedro-garza-garcia-mexico,diciembre de 2026
+San Pedro Garza García (México),renta,Apartamentos,818,50000,,,2530,466.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-san-pedro-garza-garcia-mexico,diciembre de 2026
+San Pedro Garza García (México),renta,Casas,222,68250,,,3453,213.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-san-pedro-garza-garcia-mexico,diciembre de 2026
+"San Rafael, Ciudad de México (México)",renta,todos,66,24745,20205.0,31785.0,1252,514.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-san-rafael-ciudad-de-mexico-mexico,diciembre de 2026
+"San Rafael, Ciudad de México (México)",renta,Apartamentos,62,24745,,,1252,514.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-san-rafael-ciudad-de-mexico-mexico,diciembre de 2026
+"Santa Fe, Ciudad de México (México)",renta,todos,119,32000,24000.0,45000.0,1619,285.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-santa-fe-ciudad-de-mexico-mexico,diciembre de 2026
+"Santa Fe, Ciudad de México (México)",renta,Apartamentos,118,32000,,,1619,287.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-santa-fe-ciudad-de-mexico-mexico,diciembre de 2026
+"Santa Fe Cuajimalpa, Cuajimalpa de Morelos (México)",renta,todos,40,232701,117004.0,321340.0,11775,400.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-santa-fe-cuajimalpa-cuajimalpa-de-morelos-mexico,diciembre de 2026
+"Santa Fe Cuajimalpa, Cuajimalpa de Morelos (México)",renta,Otros,38,245359,,,12415,400.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-santa-fe-cuajimalpa-cuajimalpa-de-morelos-mexico,diciembre de 2026
+"Santa María la Ribera, Ciudad de México (México)",renta,todos,32,20900,18763.0,26888.0,1058,392.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-santa-maria-la-ribera-ciudad-de-mexico-mexico,diciembre de 2026
+"Santa María la Ribera, Ciudad de México (México)",renta,Apartamentos,31,20800,,,1052,,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-santa-maria-la-ribera-ciudad-de-mexico-mexico,diciembre de 2026
+"Santa Maria, Monterrey (México)",renta,todos,86,36500,33000.0,40375.0,1847,352.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-santa-maria-monterrey-mexico,diciembre de 2026
+"Santa Maria, Monterrey (México)",renta,Apartamentos,82,36000,,,1822,352.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-santa-maria-monterrey-mexico,diciembre de 2026
+"Solares, Zapopan (México)",renta,todos,95,28500,21500.0,35000.0,1442,201.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-solares-zapopan-mexico,diciembre de 2026
+"Solares, Zapopan (México)",renta,Apartamentos,45,21000,,,1063,315.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-solares-zapopan-mexico,diciembre de 2026
+"Solares, Zapopan (México)",renta,Casas,50,35000,,,1771,159.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-solares-zapopan-mexico,diciembre de 2026
+"Tabacalera, Ciudad de México (México)",renta,todos,66,31500,25000.0,40000.0,1594,448.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tabacalera-ciudad-de-mexico-mexico,diciembre de 2026
+"Tabacalera, Ciudad de México (México)",renta,Apartamentos,65,31000,,,1569,451.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tabacalera-ciudad-de-mexico-mexico,diciembre de 2026
+"Tecnológico, Monterrey (México)",renta,todos,67,24000,16500.0,30300.0,1214,351.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tecnologico-monterrey-mexico,diciembre de 2026
+"Tecnológico, Monterrey (México)",renta,Apartamentos,65,24000,,,1214,353.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tecnologico-monterrey-mexico,diciembre de 2026
+Tlajomulco de Zúñiga (México),renta,todos,198,24000,17563.0,30375.0,1214,126.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tlajomulco-de-zuniga-mexico,diciembre de 2026
+Tlajomulco de Zúñiga (México),renta,Apartamentos,38,25500,,,1290,223.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tlajomulco-de-zuniga-mexico,diciembre de 2026
+Tlajomulco de Zúñiga (México),renta,Casas,157,23000,,,1164,119.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tlajomulco-de-zuniga-mexico,diciembre de 2026
+"Tulum Centro, Tulum (México)",renta,todos,247,18000,12750.0,26000.0,911,200.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tulum-centro-tulum-mexico,diciembre de 2026
+"Tulum Centro, Tulum (México)",renta,Apartamentos,199,16000,,,810,191.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tulum-centro-tulum-mexico,diciembre de 2026
+"Tulum Centro, Tulum (México)",renta,Casas,42,26500,,,1341,234.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tulum-centro-tulum-mexico,diciembre de 2026
+Tulum (México),renta,todos,1086,18000,14000.0,28000.0,911,211.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tulum-mexico,diciembre de 2026
+Tulum (México),renta,Apartamentos,899,17000,,,860,200.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tulum-mexico,diciembre de 2026
+Tulum (México),renta,Casas,171,35000,,,1771,293.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tulum-mexico,diciembre de 2026
+"Tumben Kaa, Tulum (México)",renta,todos,72,20000,15000.0,35000.0,1012,207.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tumben-kaa-tulum-mexico,diciembre de 2026
+"Tumben Kaa, Tulum (México)",renta,Apartamentos,47,17500,,,886,185.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-tumben-kaa-tulum-mexico,diciembre de 2026
+"Valle Del Campestre, San Pedro Garza García (México)",renta,todos,65,85000,51000.0,140000.0,4301,638.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-valle-del-campestre-san-pedro-garza-garcia-mexico,diciembre de 2026
+"Valle Del Campestre, San Pedro Garza García (México)",renta,Apartamentos,56,88000,,,4453,638.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-valle-del-campestre-san-pedro-garza-garcia-mexico,diciembre de 2026
+"Valle Real, Zapopan (México)",renta,todos,193,34000,27000.0,43000.0,1720,282.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-valle-real-zapopan-mexico,diciembre de 2026
+"Valle Real, Zapopan (México)",renta,Apartamentos,163,32000,,,1619,286.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-valle-real-zapopan-mexico,diciembre de 2026
+"Valle Real, Zapopan (México)",renta,Casas,30,62500,,,3163,178.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-valle-real-zapopan-mexico,diciembre de 2026
+"Vista Hermosa, Monterrey (México)",renta,todos,36,25500,18625.0,35500.0,1290,257.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-vista-hermosa-monterrey-mexico,diciembre de 2026
+"Xoco, Ciudad de México (México)",renta,todos,49,35000,29000.0,40500.0,1771,370.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-xoco-ciudad-de-mexico-mexico,diciembre de 2026
+"Xoco, Ciudad de México (México)",renta,Apartamentos,48,34500,,,1746,371.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-xoco-ciudad-de-mexico-mexico,diciembre de 2026
+Zapopan (México),renta,todos,2404,26800,18000.0,40394.0,1356,221.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-zapopan-mexico,diciembre de 2026
+Zapopan (México),renta,Apartamentos,1521,26000,,,1316,279.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-zapopan-mexico,diciembre de 2026
+Zapopan (México),renta,Casas,881,28000,,,1417,142.0,MXN,México,https://www.aptologia.com/estudios/indice-precios-renta-zapopan-mexico,diciembre de 2026
